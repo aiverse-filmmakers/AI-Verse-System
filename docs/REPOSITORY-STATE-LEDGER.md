@@ -11,18 +11,18 @@ Regenerate with `python scripts/refresh_repository_state.py --write-ledger`. Ver
 - Refresh mode: `full-refresh`
 - Refresh scope: `global`
 - Refresh status: `complete`
-- Refresh evidence revision: `f10ee92fd7e659e9d949560c629d1f30302b5ef4`
-- Last full refresh: `f10ee92fd7e659e9d949560c629d1f30302b5ef4`
+- Refresh evidence revision: `b926c102db1d4ddf5700ffdc87add91a6890a952`
+- Last full refresh: `b926c102db1d4ddf5700ffdc87add91a6890a952`
 - Watchdog: `WATCHDOG-CURRENT`
-- Watchdog reason: Successful Registry-derived global heartbeat at 2026-12-06T11:53:23Z; all registered repositories were scanned with no access/fetch failure.
+- Watchdog reason: Successful Registry-derived global heartbeat at 2026-12-07T13:23:34Z; all registered repositories were scanned with no access/fetch failure.
 
 ## Repository state
 
 | Repository | Component | Observed HEAD | Owner acceptance | Distribution pin | Descriptor | System sync | Freshness |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| aiverse-filmmakers/AI-Verse-System | ai-verse-system | `f10ee92fd7e6` | not-applicable | not-applicable | not-applicable | not-applicable | fresh / global |
+| aiverse-filmmakers/AI-Verse-System | ai-verse-system | `b926c102db1d` | not-applicable | not-applicable | not-applicable | not-applicable | fresh / global |
 | aiverse-filmmakers/ai-verse-distribution | ai-verse-distribution | `5bf29d35fbb4` | accepted `cd2eea9531d5` | not-applicable | observed `cd2eea9531d5` / accepted | synchronized `90d3f430da49` | fresh / global |
-| aiverse-filmmakers/AI-Verse-OS | ai-verse-os | `06d22e26ba2b` | accepted `ce3ae963ba1b` | pinned `ce3ae963ba1b` / core-os-0.3.17-candidate-2026-11-15 | observed `ce3ae963ba1b` / accepted | synchronized `90d3f430da49` | fresh / global |
+| aiverse-filmmakers/AI-Verse-OS | ai-verse-os | `9066aa8d6f1e` | accepted `ce3ae963ba1b` | pinned `ce3ae963ba1b` / core-os-0.3.17-candidate-2026-11-15 | observed `ce3ae963ba1b` / accepted | synchronized `90d3f430da49` | fresh / global |
 | aiverse-filmmakers/AI-Verse-Brain | ai-verse-brain | `a43c369eff28` | accepted `14ded0120c11` | pinned `14ded0120c11` / core-os-0.3.17-candidate-2026-11-15 | observed `14ded0120c11` / accepted | synchronized `967013147705` | fresh / global |
 | aiverse-filmmakers/AI-Verse-Memory | ai-verse-memory | `d753c99fbc76` | accepted `181bf983fcfd` | pinned `181bf983fcfd` / core-os-0.3.17-candidate-2026-11-15 | observed `181bf983fcfd` / accepted | synchronized `1ff43cd377e7` | fresh / global |
 | aiverse-filmmakers/AI-Verse-Skills | ai-verse-skills | `d2792f27d314` | accepted `8651b310ce03` | pinned `8651b310ce03` / core-os-0.3.17-candidate-2026-11-15 | observed `8651b310ce03` / accepted | synchronized `cbd448f7cebe` | fresh / global |
