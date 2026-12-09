@@ -26,36 +26,36 @@
       1362252045,
       1364456634
     ],
-    "evidence_revision": "948b11da2869d7fefeb4499b41997053af15f0a5",
+    "evidence_revision": "9085a5286d11340ea3e78e897d72648471f5a050",
     "last_scoped_refresh": {
       "scope": "global",
       "status": "complete",
-      "evidence_revision": "948b11da2869d7fefeb4499b41997053af15f0a5",
-      "observed_at": "2026-12-08T14:24:52Z"
+      "evidence_revision": "9085a5286d11340ea3e78e897d72648471f5a050",
+      "observed_at": "2026-12-09T16:41:58Z"
     },
     "last_full_refresh": {
       "scope": "global",
       "status": "complete",
-      "evidence_revision": "948b11da2869d7fefeb4499b41997053af15f0a5",
-      "observed_at": "2026-12-08T14:24:52Z"
+      "evidence_revision": "9085a5286d11340ea3e78e897d72648471f5a050",
+      "observed_at": "2026-12-09T16:41:58Z"
     }
   },
   "watchdog": {
     "status": "WATCHDOG-CURRENT",
-    "heartbeat_revision": "948b11da2869d7fefeb4499b41997053af15f0a5",
+    "heartbeat_revision": "9085a5286d11340ea3e78e897d72648471f5a050",
     "last_successful_full_scan": {
       "scope": "global",
       "status": "complete",
-      "evidence_revision": "948b11da2869d7fefeb4499b41997053af15f0a5",
-      "observed_at": "2026-12-08T14:24:52Z"
+      "evidence_revision": "9085a5286d11340ea3e78e897d72648471f5a050",
+      "observed_at": "2026-12-09T16:41:58Z"
     },
-    "reason": "Successful Registry-derived global heartbeat at 2026-12-08T14:24:52Z; all registered repositories were scanned with no access/fetch failure."
+    "reason": "Successful Registry-derived global heartbeat at 2026-12-09T16:41:58Z; all registered repositories were scanned with no access/fetch failure."
   },
   "repositories": [
     {
       "repository_id": 1367664026,
       "access": "verified",
-      "observed_head": "948b11da2869d7fefeb4499b41997053af15f0a5",
+      "observed_head": "9085a5286d11340ea3e78e897d72648471f5a050",
       "owner_acceptance": {
         "status": "not-applicable",
         "revision": null,
@@ -82,7 +82,7 @@
       "freshness": {
         "scope": "global",
         "status": "fresh",
-        "evidence_revision": "948b11da2869d7fefeb4499b41997053af15f0a5"
+        "evidence_revision": "9085a5286d11340ea3e78e897d72648471f5a050"
       }
     },
     {
@@ -127,7 +127,7 @@
       "freshness": {
         "scope": "global",
         "status": "fresh",
-        "evidence_revision": "948b11da2869d7fefeb4499b41997053af15f0a5"
+        "evidence_revision": "9085a5286d11340ea3e78e897d72648471f5a050"
       }
     },
     {
@@ -177,7 +177,7 @@
       "freshness": {
         "scope": "global",
         "status": "fresh",
-        "evidence_revision": "948b11da2869d7fefeb4499b41997053af15f0a5"
+        "evidence_revision": "9085a5286d11340ea3e78e897d72648471f5a050"
       }
     },
     {
@@ -224,7 +224,7 @@
       "freshness": {
         "scope": "global",
         "status": "fresh",
-        "evidence_revision": "948b11da2869d7fefeb4499b41997053af15f0a5"
+        "evidence_revision": "9085a5286d11340ea3e78e897d72648471f5a050"
       }
     },
     {
@@ -273,7 +273,7 @@
       "freshness": {
         "scope": "global",
         "status": "fresh",
-        "evidence_revision": "948b11da2869d7fefeb4499b41997053af15f0a5"
+        "evidence_revision": "9085a5286d11340ea3e78e897d72648471f5a050"
       }
     },
     {
@@ -326,7 +326,7 @@
       "freshness": {
         "scope": "global",
         "status": "fresh",
-        "evidence_revision": "948b11da2869d7fefeb4499b41997053af15f0a5"
+        "evidence_revision": "9085a5286d11340ea3e78e897d72648471f5a050"
       }
     },
     {
@@ -373,7 +373,7 @@
       "freshness": {
         "scope": "global",
         "status": "fresh",
-        "evidence_revision": "948b11da2869d7fefeb4499b41997053af15f0a5"
+        "evidence_revision": "9085a5286d11340ea3e78e897d72648471f5a050"
       }
     },
     {
@@ -412,7 +412,7 @@
       "freshness": {
         "scope": "global",
         "status": "fresh",
-        "evidence_revision": "948b11da2869d7fefeb4499b41997053af15f0a5"
+        "evidence_revision": "9085a5286d11340ea3e78e897d72648471f5a050"
       }
     },
     {
@@ -451,7 +451,7 @@
       "freshness": {
         "scope": "global",
         "status": "fresh",
-        "evidence_revision": "948b11da2869d7fefeb4499b41997053af15f0a5"
+        "evidence_revision": "9085a5286d11340ea3e78e897d72648471f5a050"
       }
     },
     {
@@ -490,7 +490,7 @@
       "freshness": {
         "scope": "global",
         "status": "fresh",
-        "evidence_revision": "948b11da2869d7fefeb4499b41997053af15f0a5"
+        "evidence_revision": "9085a5286d11340ea3e78e897d72648471f5a050"
       }
     },
     {
@@ -529,7 +529,7 @@
       "freshness": {
         "scope": "global",
         "status": "fresh",
-        "evidence_revision": "948b11da2869d7fefeb4499b41997053af15f0a5"
+        "evidence_revision": "9085a5286d11340ea3e78e897d72648471f5a050"
       }
     },
     {
@@ -568,7 +568,7 @@
       "freshness": {
         "scope": "global",
         "status": "fresh",
-        "evidence_revision": "948b11da2869d7fefeb4499b41997053af15f0a5"
+        "evidence_revision": "9085a5286d11340ea3e78e897d72648471f5a050"
       }
     },
     {
@@ -607,7 +607,7 @@
       "freshness": {
         "scope": "global",
         "status": "fresh",
-        "evidence_revision": "948b11da2869d7fefeb4499b41997053af15f0a5"
+        "evidence_revision": "9085a5286d11340ea3e78e897d72648471f5a050"
       }
     },
     {
@@ -640,7 +640,7 @@
       "freshness": {
         "scope": "global",
         "status": "fresh",
-        "evidence_revision": "948b11da2869d7fefeb4499b41997053af15f0a5"
+        "evidence_revision": "9085a5286d11340ea3e78e897d72648471f5a050"
       }
     }
   ],
