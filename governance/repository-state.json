@@ -26,36 +26,36 @@
       1362252045,
       1364456634
     ],
-    "evidence_revision": "337a8242371744fbcbd55438265a434cec300fc0",
+    "evidence_revision": "2f87aa756f5d2d68e47399c6da6e4ea35d6189d9",
     "last_scoped_refresh": {
       "scope": "global",
       "status": "complete",
-      "evidence_revision": "337a8242371744fbcbd55438265a434cec300fc0",
-      "observed_at": "2026-12-10T18:09:11Z"
+      "evidence_revision": "2f87aa756f5d2d68e47399c6da6e4ea35d6189d9",
+      "observed_at": "2026-12-11T19:32:01Z"
     },
     "last_full_refresh": {
       "scope": "global",
       "status": "complete",
-      "evidence_revision": "337a8242371744fbcbd55438265a434cec300fc0",
-      "observed_at": "2026-12-10T18:09:11Z"
+      "evidence_revision": "2f87aa756f5d2d68e47399c6da6e4ea35d6189d9",
+      "observed_at": "2026-12-11T19:32:01Z"
     }
   },
   "watchdog": {
     "status": "WATCHDOG-CURRENT",
-    "heartbeat_revision": "337a8242371744fbcbd55438265a434cec300fc0",
+    "heartbeat_revision": "2f87aa756f5d2d68e47399c6da6e4ea35d6189d9",
     "last_successful_full_scan": {
       "scope": "global",
       "status": "complete",
-      "evidence_revision": "337a8242371744fbcbd55438265a434cec300fc0",
-      "observed_at": "2026-12-10T18:09:11Z"
+      "evidence_revision": "2f87aa756f5d2d68e47399c6da6e4ea35d6189d9",
+      "observed_at": "2026-12-11T19:32:01Z"
     },
-    "reason": "Successful Registry-derived global heartbeat at 2026-12-10T18:09:11Z; all registered repositories were scanned with no access/fetch failure."
+    "reason": "Successful Registry-derived global heartbeat at 2026-12-11T19:32:01Z; all registered repositories were scanned with no access/fetch failure."
   },
   "repositories": [
     {
       "repository_id": 1367664026,
       "access": "verified",
-      "observed_head": "337a8242371744fbcbd55438265a434cec300fc0",
+      "observed_head": "2f87aa756f5d2d68e47399c6da6e4ea35d6189d9",
       "owner_acceptance": {
         "status": "not-applicable",
         "revision": null,
@@ -82,7 +82,7 @@
       "freshness": {
         "scope": "global",
         "status": "fresh",
-        "evidence_revision": "337a8242371744fbcbd55438265a434cec300fc0"
+        "evidence_revision": "2f87aa756f5d2d68e47399c6da6e4ea35d6189d9"
       }
     },
     {
@@ -127,18 +127,18 @@
       "freshness": {
         "scope": "global",
         "status": "fresh",
-        "evidence_revision": "337a8242371744fbcbd55438265a434cec300fc0"
+        "evidence_revision": "2f87aa756f5d2d68e47399c6da6e4ea35d6189d9"
       }
     },
     {
       "repository_id": 1361862361,
       "access": "verified",
-      "observed_head": "9066aa8d6f1e6d4eb20b89ce532ca28241bc7fc3",
+      "observed_head": "9a68fa70be3deae9c872daa3051323ca228e69db",
       "owner_acceptance": {
         "status": "accepted",
-        "revision": "ce3ae963ba1b2d9cecfc4f35896b4838eec472c9",
+        "revision": "51123b07e339cb13cc0a909c96b382cf6400f568",
         "evidence_refs": [
-          "aiverse-filmmakers/AI-Verse-OS@9066aa8d6f1e6d4eb20b89ce532ca28241bc7fc3:release/component-release.json"
+          "aiverse-filmmakers/AI-Verse-OS@9a68fa70be3deae9c872daa3051323ca228e69db:release/component-release.json"
         ]
       },
       "distribution_pin": {
@@ -152,11 +152,11 @@
       },
       "descriptor": {
         "status": "observed",
-        "revision": "ce3ae963ba1b2d9cecfc4f35896b4838eec472c9",
+        "revision": "51123b07e339cb13cc0a909c96b382cf6400f568",
         "release_status": "accepted",
-        "blob_sha": "9ad179ed935ad743ebdc9934c7c1e16a39a87c99",
+        "blob_sha": "31cf246d8cb83ac82bf0857eceb52ff09d76e6eb",
         "evidence_refs": [
-          "aiverse-filmmakers/AI-Verse-OS@9066aa8d6f1e6d4eb20b89ce532ca28241bc7fc3:release/component-release.json"
+          "aiverse-filmmakers/AI-Verse-OS@9a68fa70be3deae9c872daa3051323ca228e69db:release/component-release.json"
         ]
       },
       "system_sync": {
@@ -177,18 +177,18 @@
       "freshness": {
         "scope": "global",
         "status": "fresh",
-        "evidence_revision": "337a8242371744fbcbd55438265a434cec300fc0"
+        "evidence_revision": "2f87aa756f5d2d68e47399c6da6e4ea35d6189d9"
       }
     },
     {
       "repository_id": 1362233598,
       "access": "verified",
-      "observed_head": "a43c369eff28a44500a1d80b9661f41798fa61bf",
+      "observed_head": "9db8b7b42d9dffc6ad5b1da91529343c9f124557",
       "owner_acceptance": {
         "status": "accepted",
-        "revision": "14ded0120c11362024864d50d47f1996e66530e8",
+        "revision": "90dd325b1d722fdb94aa0abd8744e976aaef38f1",
         "evidence_refs": [
-          "aiverse-filmmakers/AI-Verse-Brain@a43c369eff28a44500a1d80b9661f41798fa61bf:release/component-release.json"
+          "aiverse-filmmakers/AI-Verse-Brain@9db8b7b42d9dffc6ad5b1da91529343c9f124557:release/component-release.json"
         ]
       },
       "distribution_pin": {
@@ -202,11 +202,11 @@
       },
       "descriptor": {
         "status": "observed",
-        "revision": "14ded0120c11362024864d50d47f1996e66530e8",
+        "revision": "90dd325b1d722fdb94aa0abd8744e976aaef38f1",
         "release_status": "accepted",
-        "blob_sha": "c46de7f161862f6fec72b1da814942297f5ea53f",
+        "blob_sha": "8c26d087be97828393b2f6e96bee253fcf3b3279",
         "evidence_refs": [
-          "aiverse-filmmakers/AI-Verse-Brain@a43c369eff28a44500a1d80b9661f41798fa61bf:release/component-release.json"
+          "aiverse-filmmakers/AI-Verse-Brain@9db8b7b42d9dffc6ad5b1da91529343c9f124557:release/component-release.json"
         ]
       },
       "system_sync": {
@@ -224,18 +224,18 @@
       "freshness": {
         "scope": "global",
         "status": "fresh",
-        "evidence_revision": "337a8242371744fbcbd55438265a434cec300fc0"
+        "evidence_revision": "2f87aa756f5d2d68e47399c6da6e4ea35d6189d9"
       }
     },
     {
       "repository_id": 1361910454,
       "access": "verified",
-      "observed_head": "d753c99fbc764687f4809d47924a8f3a2600f5a9",
+      "observed_head": "8d549b41a0892116bae979bcf37f59f02a23b0e3",
       "owner_acceptance": {
         "status": "accepted",
-        "revision": "181bf983fcfdd2646aedf0251a0c085bf288dcd8",
+        "revision": "1cafa3df05b427c3cce83ef43551762e326120b1",
         "evidence_refs": [
-          "aiverse-filmmakers/AI-Verse-Memory@d753c99fbc764687f4809d47924a8f3a2600f5a9:release/component-release.json"
+          "aiverse-filmmakers/AI-Verse-Memory@8d549b41a0892116bae979bcf37f59f02a23b0e3:release/component-release.json"
         ]
       },
       "distribution_pin": {
@@ -249,11 +249,11 @@
       },
       "descriptor": {
         "status": "observed",
-        "revision": "181bf983fcfdd2646aedf0251a0c085bf288dcd8",
+        "revision": "1cafa3df05b427c3cce83ef43551762e326120b1",
         "release_status": "accepted",
-        "blob_sha": "36423c5427dd9e1419bf6b4dd18443a9a22f93bb",
+        "blob_sha": "29885b4f49d9ee9c94703e75483f594e9afff687",
         "evidence_refs": [
-          "aiverse-filmmakers/AI-Verse-Memory@d753c99fbc764687f4809d47924a8f3a2600f5a9:release/component-release.json"
+          "aiverse-filmmakers/AI-Verse-Memory@8d549b41a0892116bae979bcf37f59f02a23b0e3:release/component-release.json"
         ]
       },
       "system_sync": {
@@ -273,18 +273,18 @@
       "freshness": {
         "scope": "global",
         "status": "fresh",
-        "evidence_revision": "337a8242371744fbcbd55438265a434cec300fc0"
+        "evidence_revision": "2f87aa756f5d2d68e47399c6da6e4ea35d6189d9"
       }
     },
     {
       "repository_id": 1362243580,
       "access": "verified",
-      "observed_head": "d2792f27d314e92b6c3494b765cf2dc811d214f3",
+      "observed_head": "334f1b2721e7efceddca8062844bf0d0b54c9cce",
       "owner_acceptance": {
         "status": "accepted",
-        "revision": "8651b310ce03f0b8acd71ed1f7c1920b450adcae",
+        "revision": "92ae1b48fdbd6b9a2599a2457e1966193a99197c",
         "evidence_refs": [
-          "aiverse-filmmakers/AI-Verse-Skills@d2792f27d314e92b6c3494b765cf2dc811d214f3:release/component-release.json"
+          "aiverse-filmmakers/AI-Verse-Skills@334f1b2721e7efceddca8062844bf0d0b54c9cce:release/component-release.json"
         ]
       },
       "distribution_pin": {
@@ -298,11 +298,11 @@
       },
       "descriptor": {
         "status": "observed",
-        "revision": "8651b310ce03f0b8acd71ed1f7c1920b450adcae",
+        "revision": "92ae1b48fdbd6b9a2599a2457e1966193a99197c",
         "release_status": "accepted",
-        "blob_sha": "6842cc0ca0892fc9ca0add74da065c864d819a2c",
+        "blob_sha": "8787f3de2c6d50e1b2f1b4cfccd1e156ebd1baca",
         "evidence_refs": [
-          "aiverse-filmmakers/AI-Verse-Skills@d2792f27d314e92b6c3494b765cf2dc811d214f3:release/component-release.json"
+          "aiverse-filmmakers/AI-Verse-Skills@334f1b2721e7efceddca8062844bf0d0b54c9cce:release/component-release.json"
         ]
       },
       "system_sync": {
@@ -326,18 +326,18 @@
       "freshness": {
         "scope": "global",
         "status": "fresh",
-        "evidence_revision": "337a8242371744fbcbd55438265a434cec300fc0"
+        "evidence_revision": "2f87aa756f5d2d68e47399c6da6e4ea35d6189d9"
       }
     },
     {
       "repository_id": 1364457521,
       "access": "verified",
-      "observed_head": "41b8e567ae5a1be27424b8ef237fa3a42d04d625",
+      "observed_head": "253f2621aa2db3b1014fdaeeab2b01202123b6a0",
       "owner_acceptance": {
         "status": "accepted",
-        "revision": "f8978f8f7a1bc94edecddc2662112233289159a3",
+        "revision": "e847c83ced75f4676af7594a74c0a3d087a00f25",
         "evidence_refs": [
-          "aiverse-filmmakers/AI-Verse-Data@41b8e567ae5a1be27424b8ef237fa3a42d04d625:release/component-release.json"
+          "aiverse-filmmakers/AI-Verse-Data@253f2621aa2db3b1014fdaeeab2b01202123b6a0:release/component-release.json"
         ]
       },
       "distribution_pin": {
@@ -351,11 +351,11 @@
       },
       "descriptor": {
         "status": "observed",
-        "revision": "f8978f8f7a1bc94edecddc2662112233289159a3",
+        "revision": "e847c83ced75f4676af7594a74c0a3d087a00f25",
         "release_status": "accepted",
-        "blob_sha": "1944fabb102843682e3dd29414c1626af15424d7",
+        "blob_sha": "573e97c113005c09a5afcab508464f50f65bf5a6",
         "evidence_refs": [
-          "aiverse-filmmakers/AI-Verse-Data@41b8e567ae5a1be27424b8ef237fa3a42d04d625:release/component-release.json"
+          "aiverse-filmmakers/AI-Verse-Data@253f2621aa2db3b1014fdaeeab2b01202123b6a0:release/component-release.json"
         ]
       },
       "system_sync": {
@@ -373,7 +373,7 @@
       "freshness": {
         "scope": "global",
         "status": "fresh",
-        "evidence_revision": "337a8242371744fbcbd55438265a434cec300fc0"
+        "evidence_revision": "2f87aa756f5d2d68e47399c6da6e4ea35d6189d9"
       }
     },
     {
@@ -412,7 +412,7 @@
       "freshness": {
         "scope": "global",
         "status": "fresh",
-        "evidence_revision": "337a8242371744fbcbd55438265a434cec300fc0"
+        "evidence_revision": "2f87aa756f5d2d68e47399c6da6e4ea35d6189d9"
       }
     },
     {
@@ -451,7 +451,7 @@
       "freshness": {
         "scope": "global",
         "status": "fresh",
-        "evidence_revision": "337a8242371744fbcbd55438265a434cec300fc0"
+        "evidence_revision": "2f87aa756f5d2d68e47399c6da6e4ea35d6189d9"
       }
     },
     {
@@ -490,7 +490,7 @@
       "freshness": {
         "scope": "global",
         "status": "fresh",
-        "evidence_revision": "337a8242371744fbcbd55438265a434cec300fc0"
+        "evidence_revision": "2f87aa756f5d2d68e47399c6da6e4ea35d6189d9"
       }
     },
     {
@@ -529,7 +529,7 @@
       "freshness": {
         "scope": "global",
         "status": "fresh",
-        "evidence_revision": "337a8242371744fbcbd55438265a434cec300fc0"
+        "evidence_revision": "2f87aa756f5d2d68e47399c6da6e4ea35d6189d9"
       }
     },
     {
@@ -568,7 +568,7 @@
       "freshness": {
         "scope": "global",
         "status": "fresh",
-        "evidence_revision": "337a8242371744fbcbd55438265a434cec300fc0"
+        "evidence_revision": "2f87aa756f5d2d68e47399c6da6e4ea35d6189d9"
       }
     },
     {
@@ -607,7 +607,7 @@
       "freshness": {
         "scope": "global",
         "status": "fresh",
-        "evidence_revision": "337a8242371744fbcbd55438265a434cec300fc0"
+        "evidence_revision": "2f87aa756f5d2d68e47399c6da6e4ea35d6189d9"
       }
     },
     {
@@ -640,7 +640,7 @@
       "freshness": {
         "scope": "global",
         "status": "fresh",
-        "evidence_revision": "337a8242371744fbcbd55438265a434cec300fc0"
+        "evidence_revision": "2f87aa756f5d2d68e47399c6da6e4ea35d6189d9"
       }
     }
   ],
