@@ -11,6 +11,12 @@ The source and public release evidence retain their exact revision bindings.
 Current accepted component refs are observed in canonical Repository State.
 Personal installation changes remain separate.
 
+## 2026-12-12 accepted-source map (OS 0.3.20)
+
+**Accepted source:** `2218d57464251e78a81126d1785a1f511fd3952c` (OS 0.3.20), accepted in OS PR #176. Repository QC [48997510371](https://github.com/aiverse-filmmakers/AI-Verse-OS/actions/runs/48997510371) and Prospective native chat history [48997518594](https://github.com/aiverse-filmmakers/AI-Verse-OS/actions/runs/48997518594) passed on that exact revision.
+
+Changes since 0.3.17: PRs #150 to #177.
+
 ## 2026-11-15 accepted-source map (OS 0.3.17)
 
 **Accepted source:** `ce3ae963ba1b2d9cecfc4f35896b4838eec472c9` (OS 0.3.17), accepted in OS PR #149. Repository QC [43710238202](https://github.com/aiverse-filmmakers/AI-Verse-OS/actions/runs/43710238202) and Prospective native chat history [43710275560](https://github.com/aiverse-filmmakers/AI-Verse-OS/actions/runs/43710275560) passed on that exact revision.

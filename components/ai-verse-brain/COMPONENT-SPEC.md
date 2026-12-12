@@ -10,6 +10,10 @@
 
 ---
 
+## 2026-12-12 current readiness (Brain 0.1.0-beta.4)
+
+Accepted Brain 0.1.0-beta.4 at `90dd325`. A crashed run no longer keeps its trigger slot, `BRAIN.yaml` is valid YAML again, and text handling is safe on Windows.
+
 ## 1. Executive identity
 
 **CURRENT:** AI-Verse Brain is a portable deterministic intelligence-control layer for long-horizon AI agents.

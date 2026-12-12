@@ -1,3 +1,7 @@
+## December 2026 Memory 0.3.1-beta.2 acceptance
+
+Owner acceptance of `1cafa3d` is exact and evidence-bound (see SOURCE-MAP.md).
+
 ## November 2026 Memory 0.3.1-beta.1 acceptance
 
 Owner acceptance of `181bf98` is exact and evidence-bound (see SOURCE-MAP.md).

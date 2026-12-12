@@ -1,3 +1,7 @@
+## 2026-12-12 accepted-source map (Memory 0.3.1-beta.2)
+
+**Accepted source:** `1cafa3df05b427c3cce83ef43551762e326120b1`, accepted in Memory PR #49. Owner CI [48833192725](https://github.com/aiverse-filmmakers/AI-Verse-Memory/actions/runs/48833192725) passed on that exact revision. Changes since 0.3.1-beta.1: PRs #43 to #48.
+
 ## 2026-11-15 accepted-source map (Memory 0.3.1-beta.1)
 
 **Accepted source:** `181bf983fcfdd2646aedf0251a0c085bf288dcd8`, accepted in Memory PR #42. Owner CI [43636801170](https://github.com/aiverse-filmmakers/AI-Verse-Memory/actions/runs/43636801170) passed on that exact revision. Changes since `5a853e3`: PR #41 optional meaning search.

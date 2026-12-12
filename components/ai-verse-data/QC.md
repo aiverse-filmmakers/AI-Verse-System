@@ -10,6 +10,10 @@
 
 ---
 
+## December 2026 Data acceptance
+
+Owner acceptance of `723284b` is exact and evidence-bound (see SOURCE-MAP.md).
+
 ## 2026-10-19 accepted-source and integration QC
 
 **Accepted owner source:** `f8978f8f7a1bc94edecddc2662112233289159a3`; descriptor observed at `7e9fadbd73752b24eb79e270aff6b311ad508109`. The exact owner CI/acceptance run [37645269881](https://github.com/aiverse-filmmakers/AI-Verse-Data/actions/runs/37645269881) passed.
