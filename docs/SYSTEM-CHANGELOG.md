@@ -1,3 +1,17 @@
+## 2026-12-12: Accept OS 0.3.20, Brain 0.1.0-beta.4, Memory 0.3.1-beta.2, Skills 1.4.1 and Data 723284b
+
+OS 0.3.20 (`2218d57`, OS PR #176) asks once about saving chats and hides
+recognised passwords, lets members approve learned skills in chat, warns about
+cloud folders, and carries the fixes of OS PRs #150 to #177. Brain 0.1.0-beta.4
+(`90dd325`, PR #42), Memory 0.3.1-beta.2 (`1cafa3d`, PR #49), Skills 1.4.1
+(`92ae1b4`, PR #48) and Data (`723284b`, PR #30) bring safer writes, installs
+from the accepted release and better Windows support. Data also adds the Canvas
+document owner API; no member screen for it is claimed. Distribution is unchanged.
+Member qualification and promotion remain Distribution decisions and are not
+claimed here.
+
+---
+
 ## 2026-11-15: Accept OS 0.3.17, Skills 1.4.0, Memory 0.3.1-beta.1 and Distribution cd2eea9
 
 OS 0.3.17 (`ce3ae96`, OS PR #149) adds moving and copying an OS safely, my

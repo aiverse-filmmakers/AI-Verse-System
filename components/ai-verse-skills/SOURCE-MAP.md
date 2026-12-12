@@ -6,6 +6,10 @@
 **Audit date:** 2026-09-13  
 **Scope rule:** Skills was audited standalone. Cross-repository evidence was limited to contracts and acceptance surfaces that Skills itself names or depends on.
 
+## 2026-12-12 accepted-source map (Skills 1.4.1)
+
+**Accepted source:** `92ae1b48fdbd6b9a2599a2457e1966193a99197c` (Skills 1.4.1), accepted in Skills PR #48. Validate AI-Verse Skills [48829446308](https://github.com/aiverse-filmmakers/AI-Verse-Skills/actions/runs/48829446308) passed on that exact revision. Changes since 1.4.0: PRs #40 to #47.
+
 ## 2026-11-15 accepted-source map (Skills 1.4.0)
 
 **Accepted source:** `8651b310ce03f0b8acd71ed1f7c1920b450adcae` (Skills 1.4.0), accepted in Skills PR #39. Runtime Readiness [43636842183](https://github.com/aiverse-filmmakers/AI-Verse-Skills/actions/runs/43636842183) passed on that exact revision. Changes since 1.3.1: PRs #35 to #38.

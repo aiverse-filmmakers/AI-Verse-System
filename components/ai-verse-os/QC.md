@@ -9,6 +9,10 @@ limited to qualified local Claude Code and Codex interfaces on macOS/Linux;
 T3 and native Windows capture are not established by these results. Earlier
 audits below retain their dated scope. No personal installation update is claimed.
 
+## December 2026 OS 0.3.20 acceptance
+
+Owner acceptance of `2218d57` is exact and evidence-bound (see SOURCE-MAP.md). A replay of 37 recent real Claude Code and Codex chats in temporary folders saved all 37. Removing the learning package no longer makes the OS report itself unhealthy (OS PR #177). Known limits: a password pasted with no label near it can pass the filter, and the iCloud warning has not been seen on a Mac with iCloud Desktop and Documents switched on.
+
 ## November 2026 OS 0.3.17 acceptance
 
 Owner acceptance of `ce3ae96` is exact and evidence-bound (see SOURCE-MAP.md). The portability test covers move, rename, copy and the copy dropping the original's install ID. The tidy test asserts automatic tidying never asks about old notes. Not tried in a fresh live chat.

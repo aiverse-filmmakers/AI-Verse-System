@@ -1,5 +1,9 @@
 # AI-Verse Memory Component Specification
 
+## 2026-12-12 current readiness (Memory 0.3.1-beta.2)
+
+Accepted Memory 0.3.1-beta.2 at `1cafa3d`. Crash safe file writes, one lock owner at a time, safe text handling on Windows, and installs that use the accepted release.
+
 ## 2026-11-15 current readiness (Memory 0.3.1-beta.1)
 
 Accepted Memory 0.3.1-beta.1 at `181bf98`. Adds optional meaning search for recall using a small local model.

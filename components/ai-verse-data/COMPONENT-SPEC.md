@@ -10,6 +10,10 @@
 **Evidence rule:** this specification was reconstructed from AI-Verse-Data itself using docs/AUDIT-METHODOLOGY.md. Other repositories were not independently audited. Cross-repository evidence appears only where the Data repository itself contains pinned integration contracts or acceptance workflows.
 
 
+## 2026-12-12 current readiness (Data 0.1.0-alpha.1.dev0)
+
+Accepted Data at `723284b`. Adds the scoped Canvas document owner API (notes, links, groups, duplicates, revisions and undo); no member screen for it is claimed. Digests sort the same on every computer, line endings are fixed for Windows, and the licence is MIT.
+
 ## 2026-10-19 accepted Data source integration
 
 **Accepted owner source:** `f8978f8f7a1bc94edecddc2662112233289159a3` (Data v0.1.0-alpha.1.dev0), confirmed by the owner descriptor at observed head `7e9fadbd73752b24eb79e270aff6b311ad508109`. This exact source is the Data revision already pinned by Core release `core-first-run-rc1-2026-10-12`.

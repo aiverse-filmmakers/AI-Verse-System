@@ -10,6 +10,10 @@ Brain's deterministic intelligence architecture is unusually mature for a beta. 
 
 ---
 
+## December 2026 Brain 0.1.0-beta.4 acceptance
+
+Owner acceptance of `90dd325` is exact and evidence-bound (see SOURCE-MAP.md).
+
 ## 1. Product identity QC
 
 **Verdict: PASS WITH WORDING CAUTION**

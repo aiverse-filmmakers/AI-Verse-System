@@ -8,6 +8,10 @@
 
 Skills' immutable distribution/provider engineering is strong. The largest remaining risks are no longer transactional installation correctness. They are package admission/trust, licensing and release freeze, plus whether generic runtime "support" means more than exposing directories.
 
+## December 2026 Skills 1.4.1 acceptance
+
+Owner acceptance of `92ae1b4` is exact and evidence-bound (see SOURCE-MAP.md).
+
 ## November 2026 Skills 1.4.0 acceptance
 
 Owner acceptance of `8651b31` is exact and evidence-bound (see SOURCE-MAP.md).

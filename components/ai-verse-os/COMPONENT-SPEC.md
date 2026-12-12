@@ -1,5 +1,9 @@
 # AI-Verse OS Component Specification
 
+## 2026-12-12 current readiness (OS 0.3.20)
+
+Accepted OS 0.3.20 at `2218d57`. Since 0.3.17: installs connect Claude Code and Codex by themselves, a reinstall keeps the member's edits, API keys have one private place, helper bots have send limits and real consent checks, and doctor reports only checks it ran. Chat saving is asked once and stays off without a yes; recognised passwords and keys are replaced before saving. Members approve, reject or undo a learned skill in chat. Install, setup, update and doctor warn when a cloud folder service looks after the OS folder.
+
 ## 2026-11-15 current readiness (OS 0.3.17)
 
 Accepted OS 0.3.17 at `ce3ae96`. Adds the portability check and repair after a move or copy, member skills kept in `my-skills` inside the OS folder and listed for chats as 'My skills', a per skill usage counter, project skill note answers, saving into another project on the operator's yes, tidy supersede, `history locate`, and goal confirmation in a question box. A copied OS no longer carries the original's install ID (PR #147). Automatic tidying no longer asks the operator about old notes in unrelated chats (PR #148).

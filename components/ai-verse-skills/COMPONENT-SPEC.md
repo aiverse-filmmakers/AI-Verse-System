@@ -8,6 +8,10 @@
 **Fresh standalone review:** 2026-09-13  
 **Method:** `docs/AUDIT-METHODOLOGY.md`
 
+## 2026-12-12 current readiness (Skills 1.4.1)
+
+Accepted Skills 1.4.1 at `92ae1b4`. Skill ids can no longer reach outside their folder, installs use the accepted release and survive partial failure, doctor flags do real checks, and the safety scan reads every text file.
+
 ## 2026-11-15 current readiness (Skills 1.4.0)
 
 Accepted Skills 1.4.0 at `8651b31`. Adds a skill usage list, tiny redirect skills so Codex finds retired names, `update --add-pack` for skill packs, and `red-team`, the small replacement for the removed RedTeam.

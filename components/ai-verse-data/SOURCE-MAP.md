@@ -12,6 +12,10 @@
 
 ---
 
+## 2026-12-12 accepted-source map (Data 0.1.0-alpha.1.dev0)
+
+**Accepted source:** `723284b931159d0880aed60e67a9af2f87abf8f1`, accepted in Data PR #30. Owner CI [48875659280](https://github.com/aiverse-filmmakers/AI-Verse-Data/actions/runs/48875659280) passed on that exact revision.
+
 ## 2026-10-19 accepted-source map
 
 **Accepted source:** `f8978f8f7a1bc94edecddc2662112233289159a3`; the owner descriptor observed at `7e9fadbd73752b24eb79e270aff6b311ad508109` confirms that revision. The old 8edde7d source map is 16 commits behind the accepted source.
