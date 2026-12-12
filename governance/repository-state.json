@@ -7,8 +7,8 @@
     "blob_sha": "88839264a3270d65d21297ade089f111aa843975"
   },
   "refresh": {
-    "mode": "full-refresh",
-    "scope": "global",
+    "mode": "scoped-refresh",
+    "scope": "Core",
     "status": "complete",
     "repository_ids": [
       1367664026,
@@ -17,21 +17,14 @@
       1362233598,
       1361910454,
       1362243580,
-      1364457521,
-      1368762130,
-      1368762786,
-      1362278774,
-      1368748835,
-      1364458279,
-      1362252045,
-      1364456634
+      1364457521
     ],
-    "evidence_revision": "2f87aa756f5d2d68e47399c6da6e4ea35d6189d9",
+    "evidence_revision": "580412810b86aad0e97a4aaca74b9cacea52ea1d",
     "last_scoped_refresh": {
-      "scope": "global",
+      "scope": "Core",
       "status": "complete",
-      "evidence_revision": "2f87aa756f5d2d68e47399c6da6e4ea35d6189d9",
-      "observed_at": "2026-12-11T19:32:01Z"
+      "evidence_revision": "580412810b86aad0e97a4aaca74b9cacea52ea1d",
+      "observed_at": null
     },
     "last_full_refresh": {
       "scope": "global",
@@ -55,7 +48,7 @@
     {
       "repository_id": 1367664026,
       "access": "verified",
-      "observed_head": "2f87aa756f5d2d68e47399c6da6e4ea35d6189d9",
+      "observed_head": "580412810b86aad0e97a4aaca74b9cacea52ea1d",
       "owner_acceptance": {
         "status": "not-applicable",
         "revision": null,
@@ -80,9 +73,9 @@
         "evidence_refs": []
       },
       "freshness": {
-        "scope": "global",
+        "scope": "Core",
         "status": "fresh",
-        "evidence_revision": "2f87aa756f5d2d68e47399c6da6e4ea35d6189d9"
+        "evidence_revision": "580412810b86aad0e97a4aaca74b9cacea52ea1d"
       }
     },
     {
@@ -125,20 +118,20 @@
         ]
       },
       "freshness": {
-        "scope": "global",
+        "scope": "Core",
         "status": "fresh",
-        "evidence_revision": "2f87aa756f5d2d68e47399c6da6e4ea35d6189d9"
+        "evidence_revision": "580412810b86aad0e97a4aaca74b9cacea52ea1d"
       }
     },
     {
       "repository_id": 1361862361,
       "access": "verified",
-      "observed_head": "9a68fa70be3deae9c872daa3051323ca228e69db",
+      "observed_head": "db1561437d0f3dbc5c8727775a78697aed4b8308",
       "owner_acceptance": {
         "status": "accepted",
-        "revision": "51123b07e339cb13cc0a909c96b382cf6400f568",
+        "revision": "2218d57464251e78a81126d1785a1f511fd3952c",
         "evidence_refs": [
-          "aiverse-filmmakers/AI-Verse-OS@9a68fa70be3deae9c872daa3051323ca228e69db:release/component-release.json"
+          "aiverse-filmmakers/AI-Verse-OS@db1561437d0f3dbc5c8727775a78697aed4b8308:release/component-release.json"
         ]
       },
       "distribution_pin": {
@@ -152,11 +145,11 @@
       },
       "descriptor": {
         "status": "observed",
-        "revision": "51123b07e339cb13cc0a909c96b382cf6400f568",
+        "revision": "2218d57464251e78a81126d1785a1f511fd3952c",
         "release_status": "accepted",
-        "blob_sha": "31cf246d8cb83ac82bf0857eceb52ff09d76e6eb",
+        "blob_sha": "cb98fe0232084b37d8a4c8f0f765610b16412e5a",
         "evidence_refs": [
-          "aiverse-filmmakers/AI-Verse-OS@9a68fa70be3deae9c872daa3051323ca228e69db:release/component-release.json"
+          "aiverse-filmmakers/AI-Verse-OS@db1561437d0f3dbc5c8727775a78697aed4b8308:release/component-release.json"
         ]
       },
       "system_sync": {
@@ -175,9 +168,9 @@
         ]
       },
       "freshness": {
-        "scope": "global",
+        "scope": "Core",
         "status": "fresh",
-        "evidence_revision": "2f87aa756f5d2d68e47399c6da6e4ea35d6189d9"
+        "evidence_revision": "580412810b86aad0e97a4aaca74b9cacea52ea1d"
       }
     },
     {
@@ -222,9 +215,9 @@
         ]
       },
       "freshness": {
-        "scope": "global",
+        "scope": "Core",
         "status": "fresh",
-        "evidence_revision": "2f87aa756f5d2d68e47399c6da6e4ea35d6189d9"
+        "evidence_revision": "580412810b86aad0e97a4aaca74b9cacea52ea1d"
       }
     },
     {
@@ -271,9 +264,9 @@
         ]
       },
       "freshness": {
-        "scope": "global",
+        "scope": "Core",
         "status": "fresh",
-        "evidence_revision": "2f87aa756f5d2d68e47399c6da6e4ea35d6189d9"
+        "evidence_revision": "580412810b86aad0e97a4aaca74b9cacea52ea1d"
       }
     },
     {
@@ -324,20 +317,20 @@
         ]
       },
       "freshness": {
-        "scope": "global",
+        "scope": "Core",
         "status": "fresh",
-        "evidence_revision": "2f87aa756f5d2d68e47399c6da6e4ea35d6189d9"
+        "evidence_revision": "580412810b86aad0e97a4aaca74b9cacea52ea1d"
       }
     },
     {
       "repository_id": 1364457521,
       "access": "verified",
-      "observed_head": "253f2621aa2db3b1014fdaeeab2b01202123b6a0",
+      "observed_head": "4b08572eb18aa41e70794cdc9dcdc0829875126c",
       "owner_acceptance": {
         "status": "accepted",
-        "revision": "e847c83ced75f4676af7594a74c0a3d087a00f25",
+        "revision": "723284b931159d0880aed60e67a9af2f87abf8f1",
         "evidence_refs": [
-          "aiverse-filmmakers/AI-Verse-Data@253f2621aa2db3b1014fdaeeab2b01202123b6a0:release/component-release.json"
+          "aiverse-filmmakers/AI-Verse-Data@4b08572eb18aa41e70794cdc9dcdc0829875126c:release/component-release.json"
         ]
       },
       "distribution_pin": {
@@ -351,11 +344,11 @@
       },
       "descriptor": {
         "status": "observed",
-        "revision": "e847c83ced75f4676af7594a74c0a3d087a00f25",
+        "revision": "723284b931159d0880aed60e67a9af2f87abf8f1",
         "release_status": "accepted",
-        "blob_sha": "573e97c113005c09a5afcab508464f50f65bf5a6",
+        "blob_sha": "c85009f3f509df40895579ace81dbb87b5595424",
         "evidence_refs": [
-          "aiverse-filmmakers/AI-Verse-Data@253f2621aa2db3b1014fdaeeab2b01202123b6a0:release/component-release.json"
+          "aiverse-filmmakers/AI-Verse-Data@4b08572eb18aa41e70794cdc9dcdc0829875126c:release/component-release.json"
         ]
       },
       "system_sync": {
@@ -371,9 +364,9 @@
         ]
       },
       "freshness": {
-        "scope": "global",
+        "scope": "Core",
         "status": "fresh",
-        "evidence_revision": "2f87aa756f5d2d68e47399c6da6e4ea35d6189d9"
+        "evidence_revision": "580412810b86aad0e97a4aaca74b9cacea52ea1d"
       }
     },
     {
