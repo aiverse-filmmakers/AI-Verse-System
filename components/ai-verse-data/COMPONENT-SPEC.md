@@ -12,7 +12,7 @@
 
 ## 2026-12-12 current readiness (Data 0.1.0-alpha.1.dev0)
 
-Accepted Data at `723284b`. Digests sort the same on every computer, line endings are fixed for Windows, and the licence is MIT.
+Accepted Data at `723284b`. Adds the scoped Canvas document owner API (notes, links, groups, duplicates, revisions and undo); no member screen for it is claimed. Digests sort the same on every computer, line endings are fixed for Windows, and the licence is MIT.
 
 ## 2026-10-19 accepted Data source integration
 
