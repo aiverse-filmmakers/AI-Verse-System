@@ -26,36 +26,36 @@
       1362252045,
       1364456634
     ],
-    "evidence_revision": "38724e9a985518c525d6c0cc407184c8dcd5f40b",
+    "evidence_revision": "d31f64638eea3e1a93f87ca28100992e808ec28b",
     "last_scoped_refresh": {
       "scope": "global",
       "status": "complete",
-      "evidence_revision": "38724e9a985518c525d6c0cc407184c8dcd5f40b",
-      "observed_at": "2026-12-12T18:10:57Z"
+      "evidence_revision": "d31f64638eea3e1a93f87ca28100992e808ec28b",
+      "observed_at": "2026-12-13T17:40:48Z"
     },
     "last_full_refresh": {
       "scope": "global",
       "status": "complete",
-      "evidence_revision": "38724e9a985518c525d6c0cc407184c8dcd5f40b",
-      "observed_at": "2026-12-12T18:10:57Z"
+      "evidence_revision": "d31f64638eea3e1a93f87ca28100992e808ec28b",
+      "observed_at": "2026-12-13T17:40:48Z"
     }
   },
   "watchdog": {
     "status": "WATCHDOG-CURRENT",
-    "heartbeat_revision": "38724e9a985518c525d6c0cc407184c8dcd5f40b",
+    "heartbeat_revision": "d31f64638eea3e1a93f87ca28100992e808ec28b",
     "last_successful_full_scan": {
       "scope": "global",
       "status": "complete",
-      "evidence_revision": "38724e9a985518c525d6c0cc407184c8dcd5f40b",
-      "observed_at": "2026-12-12T18:10:57Z"
+      "evidence_revision": "d31f64638eea3e1a93f87ca28100992e808ec28b",
+      "observed_at": "2026-12-13T17:40:48Z"
     },
-    "reason": "Successful Registry-derived global heartbeat at 2026-12-12T18:10:57Z; all registered repositories were scanned with no access/fetch failure."
+    "reason": "Successful Registry-derived global heartbeat at 2026-12-13T17:40:48Z; all registered repositories were scanned with no access/fetch failure."
   },
   "repositories": [
     {
       "repository_id": 1367664026,
       "access": "verified",
-      "observed_head": "38724e9a985518c525d6c0cc407184c8dcd5f40b",
+      "observed_head": "d31f64638eea3e1a93f87ca28100992e808ec28b",
       "owner_acceptance": {
         "status": "not-applicable",
         "revision": null,
@@ -82,18 +82,18 @@
       "freshness": {
         "scope": "global",
         "status": "fresh",
-        "evidence_revision": "38724e9a985518c525d6c0cc407184c8dcd5f40b"
+        "evidence_revision": "d31f64638eea3e1a93f87ca28100992e808ec28b"
       }
     },
     {
       "repository_id": 1350081263,
       "access": "verified",
-      "observed_head": "5bf29d35fbb49fb1195bf8410a113fe9fa249f3f",
+      "observed_head": "c7ea7fec79422ccc03e9982290b4746c23032663",
       "owner_acceptance": {
         "status": "accepted",
         "revision": "cd2eea9531d51f74f3fadf8eda0d276d413e42cd",
         "evidence_refs": [
-          "aiverse-filmmakers/ai-verse-distribution@5bf29d35fbb49fb1195bf8410a113fe9fa249f3f:release/component-release.json"
+          "aiverse-filmmakers/ai-verse-distribution@c7ea7fec79422ccc03e9982290b4746c23032663:release/component-release.json"
         ]
       },
       "distribution_pin": {
@@ -108,7 +108,7 @@
         "release_status": "accepted",
         "blob_sha": "1ca94874d33845475867c2e91003486021d94cc2",
         "evidence_refs": [
-          "aiverse-filmmakers/ai-verse-distribution@5bf29d35fbb49fb1195bf8410a113fe9fa249f3f:release/component-release.json"
+          "aiverse-filmmakers/ai-verse-distribution@c7ea7fec79422ccc03e9982290b4746c23032663:release/component-release.json"
         ]
       },
       "system_sync": {
@@ -127,7 +127,7 @@
       "freshness": {
         "scope": "global",
         "status": "fresh",
-        "evidence_revision": "38724e9a985518c525d6c0cc407184c8dcd5f40b"
+        "evidence_revision": "d31f64638eea3e1a93f87ca28100992e808ec28b"
       }
     },
     {
@@ -143,11 +143,11 @@
       },
       "distribution_pin": {
         "status": "pinned",
-        "revision": "ce3ae963ba1b2d9cecfc4f35896b4838eec472c9",
-        "release_id": "core-os-0.3.17-candidate-2026-11-15",
+        "revision": "2218d57464251e78a81126d1785a1f511fd3952c",
+        "release_id": "core-os-0.3.20-candidate-2026-12-12",
         "evidence_refs": [
-          "aiverse-filmmakers/ai-verse-distribution@5bf29d35fbb49fb1195bf8410a113fe9fa249f3f:src/aiverse_distribution/catalog/core_promotions.json",
-          "aiverse-filmmakers/ai-verse-distribution@5bf29d35fbb49fb1195bf8410a113fe9fa249f3f:release-sets/core-os-0.3.17-candidate-2026-11-15.json"
+          "aiverse-filmmakers/ai-verse-distribution@c7ea7fec79422ccc03e9982290b4746c23032663:src/aiverse_distribution/catalog/core_promotions.json",
+          "aiverse-filmmakers/ai-verse-distribution@c7ea7fec79422ccc03e9982290b4746c23032663:release-sets/core-os-0.3.20-candidate-2026-12-12.json"
         ]
       },
       "descriptor": {
@@ -177,7 +177,7 @@
       "freshness": {
         "scope": "global",
         "status": "fresh",
-        "evidence_revision": "38724e9a985518c525d6c0cc407184c8dcd5f40b"
+        "evidence_revision": "d31f64638eea3e1a93f87ca28100992e808ec28b"
       }
     },
     {
@@ -193,11 +193,11 @@
       },
       "distribution_pin": {
         "status": "pinned",
-        "revision": "14ded0120c11362024864d50d47f1996e66530e8",
-        "release_id": "core-os-0.3.17-candidate-2026-11-15",
+        "revision": "90dd325b1d722fdb94aa0abd8744e976aaef38f1",
+        "release_id": "core-os-0.3.20-candidate-2026-12-12",
         "evidence_refs": [
-          "aiverse-filmmakers/ai-verse-distribution@5bf29d35fbb49fb1195bf8410a113fe9fa249f3f:src/aiverse_distribution/catalog/core_promotions.json",
-          "aiverse-filmmakers/ai-verse-distribution@5bf29d35fbb49fb1195bf8410a113fe9fa249f3f:release-sets/core-os-0.3.17-candidate-2026-11-15.json"
+          "aiverse-filmmakers/ai-verse-distribution@c7ea7fec79422ccc03e9982290b4746c23032663:src/aiverse_distribution/catalog/core_promotions.json",
+          "aiverse-filmmakers/ai-verse-distribution@c7ea7fec79422ccc03e9982290b4746c23032663:release-sets/core-os-0.3.20-candidate-2026-12-12.json"
         ]
       },
       "descriptor": {
@@ -224,7 +224,7 @@
       "freshness": {
         "scope": "global",
         "status": "fresh",
-        "evidence_revision": "38724e9a985518c525d6c0cc407184c8dcd5f40b"
+        "evidence_revision": "d31f64638eea3e1a93f87ca28100992e808ec28b"
       }
     },
     {
@@ -240,11 +240,11 @@
       },
       "distribution_pin": {
         "status": "pinned",
-        "revision": "181bf983fcfdd2646aedf0251a0c085bf288dcd8",
-        "release_id": "core-os-0.3.17-candidate-2026-11-15",
+        "revision": "1cafa3df05b427c3cce83ef43551762e326120b1",
+        "release_id": "core-os-0.3.20-candidate-2026-12-12",
         "evidence_refs": [
-          "aiverse-filmmakers/ai-verse-distribution@5bf29d35fbb49fb1195bf8410a113fe9fa249f3f:src/aiverse_distribution/catalog/core_promotions.json",
-          "aiverse-filmmakers/ai-verse-distribution@5bf29d35fbb49fb1195bf8410a113fe9fa249f3f:release-sets/core-os-0.3.17-candidate-2026-11-15.json"
+          "aiverse-filmmakers/ai-verse-distribution@c7ea7fec79422ccc03e9982290b4746c23032663:src/aiverse_distribution/catalog/core_promotions.json",
+          "aiverse-filmmakers/ai-verse-distribution@c7ea7fec79422ccc03e9982290b4746c23032663:release-sets/core-os-0.3.20-candidate-2026-12-12.json"
         ]
       },
       "descriptor": {
@@ -273,27 +273,27 @@
       "freshness": {
         "scope": "global",
         "status": "fresh",
-        "evidence_revision": "38724e9a985518c525d6c0cc407184c8dcd5f40b"
+        "evidence_revision": "d31f64638eea3e1a93f87ca28100992e808ec28b"
       }
     },
     {
       "repository_id": 1362243580,
       "access": "verified",
-      "observed_head": "334f1b2721e7efceddca8062844bf0d0b54c9cce",
+      "observed_head": "89b6794576acdeabbe459467b3528166c979b15f",
       "owner_acceptance": {
         "status": "accepted",
         "revision": "92ae1b48fdbd6b9a2599a2457e1966193a99197c",
         "evidence_refs": [
-          "aiverse-filmmakers/AI-Verse-Skills@334f1b2721e7efceddca8062844bf0d0b54c9cce:release/component-release.json"
+          "aiverse-filmmakers/AI-Verse-Skills@89b6794576acdeabbe459467b3528166c979b15f:release/component-release.json"
         ]
       },
       "distribution_pin": {
         "status": "pinned",
-        "revision": "8651b310ce03f0b8acd71ed1f7c1920b450adcae",
-        "release_id": "core-os-0.3.17-candidate-2026-11-15",
+        "revision": "92ae1b48fdbd6b9a2599a2457e1966193a99197c",
+        "release_id": "core-os-0.3.20-candidate-2026-12-12",
         "evidence_refs": [
-          "aiverse-filmmakers/ai-verse-distribution@5bf29d35fbb49fb1195bf8410a113fe9fa249f3f:src/aiverse_distribution/catalog/core_promotions.json",
-          "aiverse-filmmakers/ai-verse-distribution@5bf29d35fbb49fb1195bf8410a113fe9fa249f3f:release-sets/core-os-0.3.17-candidate-2026-11-15.json"
+          "aiverse-filmmakers/ai-verse-distribution@c7ea7fec79422ccc03e9982290b4746c23032663:src/aiverse_distribution/catalog/core_promotions.json",
+          "aiverse-filmmakers/ai-verse-distribution@c7ea7fec79422ccc03e9982290b4746c23032663:release-sets/core-os-0.3.20-candidate-2026-12-12.json"
         ]
       },
       "descriptor": {
@@ -302,7 +302,7 @@
         "release_status": "accepted",
         "blob_sha": "8787f3de2c6d50e1b2f1b4cfccd1e156ebd1baca",
         "evidence_refs": [
-          "aiverse-filmmakers/AI-Verse-Skills@334f1b2721e7efceddca8062844bf0d0b54c9cce:release/component-release.json"
+          "aiverse-filmmakers/AI-Verse-Skills@89b6794576acdeabbe459467b3528166c979b15f:release/component-release.json"
         ]
       },
       "system_sync": {
@@ -326,7 +326,7 @@
       "freshness": {
         "scope": "global",
         "status": "fresh",
-        "evidence_revision": "38724e9a985518c525d6c0cc407184c8dcd5f40b"
+        "evidence_revision": "d31f64638eea3e1a93f87ca28100992e808ec28b"
       }
     },
     {
@@ -342,11 +342,11 @@
       },
       "distribution_pin": {
         "status": "pinned",
-        "revision": "f8978f8f7a1bc94edecddc2662112233289159a3",
-        "release_id": "core-os-0.3.17-candidate-2026-11-15",
+        "revision": "723284b931159d0880aed60e67a9af2f87abf8f1",
+        "release_id": "core-os-0.3.20-candidate-2026-12-12",
         "evidence_refs": [
-          "aiverse-filmmakers/ai-verse-distribution@5bf29d35fbb49fb1195bf8410a113fe9fa249f3f:src/aiverse_distribution/catalog/core_promotions.json",
-          "aiverse-filmmakers/ai-verse-distribution@5bf29d35fbb49fb1195bf8410a113fe9fa249f3f:release-sets/core-os-0.3.17-candidate-2026-11-15.json"
+          "aiverse-filmmakers/ai-verse-distribution@c7ea7fec79422ccc03e9982290b4746c23032663:src/aiverse_distribution/catalog/core_promotions.json",
+          "aiverse-filmmakers/ai-verse-distribution@c7ea7fec79422ccc03e9982290b4746c23032663:release-sets/core-os-0.3.20-candidate-2026-12-12.json"
         ]
       },
       "descriptor": {
@@ -373,7 +373,7 @@
       "freshness": {
         "scope": "global",
         "status": "fresh",
-        "evidence_revision": "38724e9a985518c525d6c0cc407184c8dcd5f40b"
+        "evidence_revision": "d31f64638eea3e1a93f87ca28100992e808ec28b"
       }
     },
     {
@@ -392,7 +392,7 @@
         "revision": null,
         "release_id": null,
         "evidence_refs": [
-          "aiverse-filmmakers/ai-verse-distribution@5bf29d35fbb49fb1195bf8410a113fe9fa249f3f:src/aiverse_distribution/catalog/core_promotions.json"
+          "aiverse-filmmakers/ai-verse-distribution@c7ea7fec79422ccc03e9982290b4746c23032663:src/aiverse_distribution/catalog/core_promotions.json"
         ]
       },
       "descriptor": {
@@ -412,7 +412,7 @@
       "freshness": {
         "scope": "global",
         "status": "fresh",
-        "evidence_revision": "38724e9a985518c525d6c0cc407184c8dcd5f40b"
+        "evidence_revision": "d31f64638eea3e1a93f87ca28100992e808ec28b"
       }
     },
     {
@@ -431,7 +431,7 @@
         "revision": null,
         "release_id": null,
         "evidence_refs": [
-          "aiverse-filmmakers/ai-verse-distribution@5bf29d35fbb49fb1195bf8410a113fe9fa249f3f:src/aiverse_distribution/catalog/core_promotions.json"
+          "aiverse-filmmakers/ai-verse-distribution@c7ea7fec79422ccc03e9982290b4746c23032663:src/aiverse_distribution/catalog/core_promotions.json"
         ]
       },
       "descriptor": {
@@ -451,7 +451,7 @@
       "freshness": {
         "scope": "global",
         "status": "fresh",
-        "evidence_revision": "38724e9a985518c525d6c0cc407184c8dcd5f40b"
+        "evidence_revision": "d31f64638eea3e1a93f87ca28100992e808ec28b"
       }
     },
     {
@@ -470,7 +470,7 @@
         "revision": null,
         "release_id": null,
         "evidence_refs": [
-          "aiverse-filmmakers/ai-verse-distribution@5bf29d35fbb49fb1195bf8410a113fe9fa249f3f:src/aiverse_distribution/catalog/core_promotions.json"
+          "aiverse-filmmakers/ai-verse-distribution@c7ea7fec79422ccc03e9982290b4746c23032663:src/aiverse_distribution/catalog/core_promotions.json"
         ]
       },
       "descriptor": {
@@ -490,7 +490,7 @@
       "freshness": {
         "scope": "global",
         "status": "fresh",
-        "evidence_revision": "38724e9a985518c525d6c0cc407184c8dcd5f40b"
+        "evidence_revision": "d31f64638eea3e1a93f87ca28100992e808ec28b"
       }
     },
     {
@@ -509,7 +509,7 @@
         "revision": null,
         "release_id": null,
         "evidence_refs": [
-          "aiverse-filmmakers/ai-verse-distribution@5bf29d35fbb49fb1195bf8410a113fe9fa249f3f:src/aiverse_distribution/catalog/core_promotions.json"
+          "aiverse-filmmakers/ai-verse-distribution@c7ea7fec79422ccc03e9982290b4746c23032663:src/aiverse_distribution/catalog/core_promotions.json"
         ]
       },
       "descriptor": {
@@ -529,7 +529,7 @@
       "freshness": {
         "scope": "global",
         "status": "fresh",
-        "evidence_revision": "38724e9a985518c525d6c0cc407184c8dcd5f40b"
+        "evidence_revision": "d31f64638eea3e1a93f87ca28100992e808ec28b"
       }
     },
     {
@@ -548,7 +548,7 @@
         "revision": null,
         "release_id": null,
         "evidence_refs": [
-          "aiverse-filmmakers/ai-verse-distribution@5bf29d35fbb49fb1195bf8410a113fe9fa249f3f:src/aiverse_distribution/catalog/core_promotions.json"
+          "aiverse-filmmakers/ai-verse-distribution@c7ea7fec79422ccc03e9982290b4746c23032663:src/aiverse_distribution/catalog/core_promotions.json"
         ]
       },
       "descriptor": {
@@ -568,7 +568,7 @@
       "freshness": {
         "scope": "global",
         "status": "fresh",
-        "evidence_revision": "38724e9a985518c525d6c0cc407184c8dcd5f40b"
+        "evidence_revision": "d31f64638eea3e1a93f87ca28100992e808ec28b"
       }
     },
     {
@@ -587,7 +587,7 @@
         "revision": null,
         "release_id": null,
         "evidence_refs": [
-          "aiverse-filmmakers/ai-verse-distribution@5bf29d35fbb49fb1195bf8410a113fe9fa249f3f:src/aiverse_distribution/catalog/core_promotions.json"
+          "aiverse-filmmakers/ai-verse-distribution@c7ea7fec79422ccc03e9982290b4746c23032663:src/aiverse_distribution/catalog/core_promotions.json"
         ]
       },
       "descriptor": {
@@ -607,7 +607,7 @@
       "freshness": {
         "scope": "global",
         "status": "fresh",
-        "evidence_revision": "38724e9a985518c525d6c0cc407184c8dcd5f40b"
+        "evidence_revision": "d31f64638eea3e1a93f87ca28100992e808ec28b"
       }
     },
     {
@@ -640,7 +640,7 @@
       "freshness": {
         "scope": "global",
         "status": "fresh",
-        "evidence_revision": "38724e9a985518c525d6c0cc407184c8dcd5f40b"
+        "evidence_revision": "d31f64638eea3e1a93f87ca28100992e808ec28b"
       }
     }
   ],

@@ -11,22 +11,22 @@ Regenerate with `python scripts/refresh_repository_state.py --write-ledger`. Ver
 - Refresh mode: `full-refresh`
 - Refresh scope: `global`
 - Refresh status: `complete`
-- Refresh evidence revision: `38724e9a985518c525d6c0cc407184c8dcd5f40b`
-- Last full refresh: `38724e9a985518c525d6c0cc407184c8dcd5f40b`
+- Refresh evidence revision: `d31f64638eea3e1a93f87ca28100992e808ec28b`
+- Last full refresh: `d31f64638eea3e1a93f87ca28100992e808ec28b`
 - Watchdog: `WATCHDOG-CURRENT`
-- Watchdog reason: Successful Registry-derived global heartbeat at 2026-12-12T18:10:57Z; all registered repositories were scanned with no access/fetch failure.
+- Watchdog reason: Successful Registry-derived global heartbeat at 2026-12-13T17:40:48Z; all registered repositories were scanned with no access/fetch failure.
 
 ## Repository state
 
 | Repository | Component | Observed HEAD | Owner acceptance | Distribution pin | Descriptor | System sync | Freshness |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| aiverse-filmmakers/AI-Verse-System | ai-verse-system | `38724e9a9855` | not-applicable | not-applicable | not-applicable | not-applicable | fresh / global |
-| aiverse-filmmakers/ai-verse-distribution | ai-verse-distribution | `5bf29d35fbb4` | accepted `cd2eea9531d5` | not-applicable | observed `cd2eea9531d5` / accepted | synchronized `90d3f430da49` | fresh / global |
-| aiverse-filmmakers/AI-Verse-OS | ai-verse-os | `db1561437d0f` | accepted `2218d5746425` | pinned `ce3ae963ba1b` / core-os-0.3.17-candidate-2026-11-15 | observed `2218d5746425` / accepted | synchronized `90d3f430da49` | fresh / global |
-| aiverse-filmmakers/AI-Verse-Brain | ai-verse-brain | `9db8b7b42d9d` | accepted `90dd325b1d72` | pinned `14ded0120c11` / core-os-0.3.17-candidate-2026-11-15 | observed `90dd325b1d72` / accepted | synchronized `967013147705` | fresh / global |
-| aiverse-filmmakers/AI-Verse-Memory | ai-verse-memory | `8d549b41a089` | accepted `1cafa3df05b4` | pinned `181bf983fcfd` / core-os-0.3.17-candidate-2026-11-15 | observed `1cafa3df05b4` / accepted | synchronized `1ff43cd377e7` | fresh / global |
-| aiverse-filmmakers/AI-Verse-Skills | ai-verse-skills | `334f1b2721e7` | accepted `92ae1b48fdbd` | pinned `8651b310ce03` / core-os-0.3.17-candidate-2026-11-15 | observed `92ae1b48fdbd` / accepted | synchronized `cbd448f7cebe` | fresh / global |
-| aiverse-filmmakers/AI-Verse-Data | ai-verse-data | `4b08572eb18a` | accepted `723284b93115` | pinned `f8978f8f7a1b` / core-os-0.3.17-candidate-2026-11-15 | observed `723284b93115` / accepted | synchronized `b4d6ec721c5d` | fresh / global |
+| aiverse-filmmakers/AI-Verse-System | ai-verse-system | `d31f64638eea` | not-applicable | not-applicable | not-applicable | not-applicable | fresh / global |
+| aiverse-filmmakers/ai-verse-distribution | ai-verse-distribution | `c7ea7fec7942` | accepted `cd2eea9531d5` | not-applicable | observed `cd2eea9531d5` / accepted | synchronized `90d3f430da49` | fresh / global |
+| aiverse-filmmakers/AI-Verse-OS | ai-verse-os | `db1561437d0f` | accepted `2218d5746425` | pinned `2218d5746425` / core-os-0.3.20-candidate-2026-12-12 | observed `2218d5746425` / accepted | synchronized `90d3f430da49` | fresh / global |
+| aiverse-filmmakers/AI-Verse-Brain | ai-verse-brain | `9db8b7b42d9d` | accepted `90dd325b1d72` | pinned `90dd325b1d72` / core-os-0.3.20-candidate-2026-12-12 | observed `90dd325b1d72` / accepted | synchronized `967013147705` | fresh / global |
+| aiverse-filmmakers/AI-Verse-Memory | ai-verse-memory | `8d549b41a089` | accepted `1cafa3df05b4` | pinned `1cafa3df05b4` / core-os-0.3.20-candidate-2026-12-12 | observed `1cafa3df05b4` / accepted | synchronized `1ff43cd377e7` | fresh / global |
+| aiverse-filmmakers/AI-Verse-Skills | ai-verse-skills | `89b6794576ac` | accepted `92ae1b48fdbd` | pinned `92ae1b48fdbd` / core-os-0.3.20-candidate-2026-12-12 | observed `92ae1b48fdbd` / accepted | synchronized `cbd448f7cebe` | fresh / global |
+| aiverse-filmmakers/AI-Verse-Data | ai-verse-data | `4b08572eb18a` | accepted `723284b93115` | pinned `723284b93115` / core-os-0.3.20-candidate-2026-12-12 | observed `723284b93115` / accepted | synchronized `b4d6ec721c5d` | fresh / global |
 | aiverse-filmmakers/AI-Verse-Gateway | ai-verse-gateway | `ceb8849ec062` | unverified | unpinned | observed `386ff40135a8` / candidate | unverified | fresh / global |
 | aiverse-filmmakers/AI-Verse-Automations | ai-verse-automations | `fda8b25b11b8` | unverified | unpinned | observed `287ce9d6718e` / candidate | unverified | fresh / global |
 | aiverse-filmmakers/AI-Verse-Multiple-Bots | ai-verse-multiple-bots | `b4ad4315e560` | unverified | unpinned | observed `ddf70ac19736` / candidate | unverified | fresh / global |
