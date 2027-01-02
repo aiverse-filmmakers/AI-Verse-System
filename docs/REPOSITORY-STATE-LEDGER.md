@@ -11,16 +11,16 @@ Regenerate with `python scripts/refresh_repository_state.py --write-ledger`. Ver
 - Refresh mode: `full-refresh`
 - Refresh scope: `global`
 - Refresh status: `complete`
-- Refresh evidence revision: `b30f67f8dcae51321bff3f3312633f6f01ad8344`
-- Last full refresh: `b30f67f8dcae51321bff3f3312633f6f01ad8344`
+- Refresh evidence revision: `79a96bb1fea0c90c125dfaca8d78c1112703dac2`
+- Last full refresh: `79a96bb1fea0c90c125dfaca8d78c1112703dac2`
 - Watchdog: `WATCHDOG-CURRENT`
-- Watchdog reason: Successful Registry-derived global heartbeat at 2027-01-01T11:02:55Z; all registered repositories were scanned with no access/fetch failure.
+- Watchdog reason: Successful Registry-derived global heartbeat at 2027-01-02T10:21:35Z; all registered repositories were scanned with no access/fetch failure.
 
 ## Repository state
 
 | Repository | Component | Observed HEAD | Owner acceptance | Distribution pin | Descriptor | System sync | Freshness |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| aiverse-filmmakers/AI-Verse-System | ai-verse-system | `b30f67f8dcae` | not-applicable | not-applicable | not-applicable | not-applicable | fresh / global |
+| aiverse-filmmakers/AI-Verse-System | ai-verse-system | `79a96bb1fea0` | not-applicable | not-applicable | not-applicable | not-applicable | fresh / global |
 | aiverse-filmmakers/ai-verse-distribution | ai-verse-distribution | `c7ea7fec7942` | accepted `cd2eea9531d5` | not-applicable | observed `cd2eea9531d5` / accepted | synchronized `90d3f430da49` | fresh / global |
 | aiverse-filmmakers/AI-Verse-OS | ai-verse-os | `db1561437d0f` | accepted `2218d5746425` | pinned `2218d5746425` / core-os-0.3.20-candidate-2026-12-12 | observed `2218d5746425` / accepted | synchronized `90d3f430da49` | fresh / global |
 | aiverse-filmmakers/AI-Verse-Brain | ai-verse-brain | `9db8b7b42d9d` | accepted `90dd325b1d72` | pinned `90dd325b1d72` / core-os-0.3.20-candidate-2026-12-12 | observed `90dd325b1d72` / accepted | synchronized `967013147705` | fresh / global |
